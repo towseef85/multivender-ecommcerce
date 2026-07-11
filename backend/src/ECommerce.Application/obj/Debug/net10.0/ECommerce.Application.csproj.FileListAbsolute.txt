@@ -1,0 +1,15 @@
+D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.csproj.AssemblyReference.cache
+D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.AssemblyInfoInputs.cache
+D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.AssemblyInfo.cs
+D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.csproj.CoreCompileInputs.cache
+D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Application\bin\Debug\net10.0\ECommerce.Application.deps.json
+D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Application\bin\Debug\net10.0\ECommerce.Application.dll
+D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Application\bin\Debug\net10.0\ECommerce.Application.pdb
+D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Application\bin\Debug\net10.0\ECommerce.Domain.dll
+D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Application\bin\Debug\net10.0\ECommerce.Domain.pdb
+D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerc.670E0CBE.Up2Date
+D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.dll
+D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Application\obj\Debug\net10.0\refint\ECommerce.Application.dll
+D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Application\obj\Debug\net10.0\ECommerce.Application.pdb
+D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Application\obj\Debug\net10.0\ref\ECommerce.Application.dll

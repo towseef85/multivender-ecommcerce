@@ -1,0 +1,25 @@
+[15:25:37 WRN] The WebRootPath was not found: D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Api\wwwroot. Static files may be unavailable.
+[15:25:37 INF] Now listening on: http://localhost:5080
+[15:25:37 INF] Application started. Press Ctrl+C to shut down.
+[15:25:37 INF] Hosting environment: Development
+[15:25:37 INF] Content root path: D:\Project_26\B2B-ecommerce\backend\src\ECommerce.Api
+[15:26:48 WRN] Failed to determine the https port for redirect.
+[15:26:48 INF] HTTP GET /api/v1/categories responded 401 in 29.7000 ms
+[15:26:48 INF] Handling PlatformLoginCommand for vendor (unresolved) by user (anonymous)
+[15:26:49 INF] Handled PlatformLoginCommand in 468ms
+[15:26:49 INF] HTTP POST /api/platform/auth/login responded 200 in 519.5241 ms
+[15:29:52 INF] Handling PlatformLoginCommand for vendor (unresolved) by user (anonymous)
+[15:29:52 INF] Handled PlatformLoginCommand in 297ms
+[15:29:52 INF] HTTP POST /api/platform/auth/login responded 200 in 305.1812 ms
+[15:29:52 INF] HTTP GET /api/v1/categories responded 401 in 1.0163 ms
+[15:29:52 INF] HTTP GET /api/platform/auth/me responded 401 in 3.1005 ms
+[15:31:07 INF] Handling PlatformLoginCommand for vendor (unresolved) by user (anonymous)
+[15:31:08 INF] Handled PlatformLoginCommand in 252ms
+[15:31:08 INF] HTTP POST /api/platform/auth/login responded 200 in 257.4183 ms
+[15:31:08 INF] HTTP GET /api/v1/categories responded 403 in 34.7316 ms
+[15:31:08 INF] Handling GetPlatformMeQuery for vendor (unresolved) by user 01KX8J7VC46ZZGA8Q85C3T8DEM
+[15:31:08 INF] Handled GetPlatformMeQuery in 10ms
+[15:31:08 INF] HTTP GET /api/platform/auth/me responded 200 in 15.2272 ms
+[15:44:09 INF] HTTP POST /api/v1/auth/login responded 401 in 0.9607 ms
+[15:45:12 INF] HTTP OPTIONS /api/platform/auth/login responded 204 in 1.1216 ms
+[15:45:12 INF] HTTP OPTIONS /api/platform/auth/login responded 204 in 0.1734 ms

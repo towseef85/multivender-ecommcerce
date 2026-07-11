@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "FEFJJngFrdo=",
+  "success": true,
+  "projectFilePath": "D:\\Project_26\\B2B-ecommerce\\backend\\src\\ECommerce.Domain\\ECommerce.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Towseef-PC\\.nuget\\packages\\ulid\\1.4.1\\ulid.1.4.1.nupkg.sha512"
+  ],
+  "logs": []
+}
